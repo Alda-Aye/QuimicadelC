@@ -1,0 +1,146 @@
+/* Estilos Generales */
+body {
+    font-family: 'Lato', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #F4F4F4;
+    color: #333;
+}
+
+/* Encabezado */
+header {
+    background-color: #FF2B00;
+    color: #ecf0f1;
+    padding: 2rem;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+/* Barra de Navegación */
+nav {
+    background-color: #000000;
+    padding: 1rem;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: #ecf0f1;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #1abc9c;
+}
+
+/* Contenido Principal */
+main {
+    padding: 20px;
+    max-width: 900px;
+    margin: 20px auto;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+section {
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+section:last-child {
+    border-bottom: none;
+}
+
+h2 {
+    color: #2c3e50;
+    border-bottom: 2px solid #1abc9c;
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #34495e;
+}
+
+/* Contenedor del Simulador */
+.simulator-container {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 10px;
+    margin: 20px 0;
+    background: #fafafa;
+    overflow: hidden; /* Clave para que el iframe respete el borde redondeado */
+}
+
+.simulator-container iframe {
+    width: 100%;
+    height: 500px;
+    border: none;
+    border-radius: 8px;
+}
+
+/* Pie de Página */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #000000;
+    color: #ecf0f1;
+    margin-top: 20px;
+}
+
+/* Línea horizontal */
+hr {
+    border: 0;
+    height: 1px;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0));
+    margin: 30px 0;
+}
+
+/* Otros */
+strong {
+    color: #D61515;
+}
+
+ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+/* --- AÑADIR ESTO AL FINAL DE TU ARCHIVO style.css --- */
+
+/* Estilo para las imágenes y GIFs */
+.content-image {
+    display: block;
+    max-width: 500px; /* Ancho máximo de la imagen */
+    width: 90%; /* La imagen ocupa el 90% de su contenedor */
+    margin: 20px auto; /* Centra la imagen horizontalmente */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Estilo para los enlaces que parecen botones */
+.link-button {
+    display: inline-block;
+    background-color: #FFFFFF;
+    color: #D61515;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.link-button:hover {
+    background-color: #16a085;
+    transform: translateY(-2px); /* Efecto de levantar el botón */
+}
